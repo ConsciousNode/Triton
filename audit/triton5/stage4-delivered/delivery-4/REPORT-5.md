@@ -1,0 +1,32 @@
+# Triton 5, Stage 4 — Delivery Report (`REPORT-5.md`)
+
+ConsciousNode SoftWorks. All numbers below are **measured** from real runs on this machine and recorded in `delivery-4/results.jsonl`.
+
+## 1. Explicit Clarifications Requested by the Studio
+1. **Where "TritonJS register accessors" were fixed:**
+   - `delivery-4/triton5.html` was **never modified** and remains **byte-identical** to Stage 2 (`work/triton/audit/triton5/delivery-2/triton5.html`), verified SHA-256: `fc37638ca5bbd2ac2d5461dd3c6a760fe3345712458467c6fa97eea699b7d16c` (450,481 bytes). No Stage 1–3 test helpers were modified.
+   - The fix was solely in our new Stage 4 Host File Bridge (`delivery-4/kernel/file-bridge.js`, lines 515–525): our first draft mistakenly read/wrote `cpu.reg[rd]` (the raw 27-tryte backing array) instead of calling Stage 2's existing `cpu.getWordNum(rd)` and `cpu.setWordNum(rd, val)` methods.
+2. **How "BFILL/BCOPY ELF load acceleration" works & DMA boundary:**
+   - The host **never** writes ELF segments directly into user RAM. The stand-in kernel (`delivery-4/kernel/t5kern.c` + `t5kern_entry.S`) opens the ELF executable via `FB_OPEN`, reads chunks into its own DMA scratch window (`DMA_PHYS_BASE = 5300 * 2187 - 1093 = 11,590,007`, size `52,488` trytes) via `FB_READ`, and **the kernel itself** copies/unpacks those bytes into mapped user frames using Triton 5 hardware `BFILL`, `BCOPY`, and the kernel's `k_unpack_code_phys` assembly loop.
+   - Verified by **Test 7 (`t5s4-07-file-bridge-dma-guard`)** covering the entire boot + ELF load + program execution: `83` host DMA write calls (`3,729,060` bytes total), **`0` trytes written outside `[DMA_PHYS_BASE, DMA_PHYS_BASE + 52488)`**, `0` out-of-bounds DMA log entries.
+3. **Machine-independent `malloc.c` choice:**
+   - Listed in `delivery-4/NETBSD-CHANGES.md`: switched from `jemalloc` (`HAVE_JEMALLOC=0`) to NetBSD's older `lib/libc/stdlib/malloc.c` under the power-of-two page rule (`PAGE_SIZE = 2187`), replaced page-mask/shift operations with `%`/`/`, and added 8-byte alignment within 2,187-byte pages so `readdir.c` (`_DIRENT_ALIGN`) and C11 `max_align_t` hold on odd pages.
+
+## 2. Measured Status by Spec Section
+| Section / Test | Status | Measured Result |
+|---|---|---|
+| **§1 ELF32 + ABI-5.md** | **PASS** | `EM_TRITON5 = 0x5435`, 16-bit LE code trytes, `p_align = 2187`, `p_paddr = p_vaddr - 1093`, TLS Variant I (`SPR_TLS` + `PT_TLS`). |
+| **§2 Cross-toolchain (`triton5--netbsd-*`)** | **PASS** | All 12 CLIs (`gcc,cc,cpp,as,ld,ar,ranlib,nm,objcopy,strip,size,objdump`) + real host `nbmake` (`work/nbmake-build/nbmake`, 884 KB). Rejects unknown flags with exit 1. |
+| **§3 Compiler debts & regressions** | **PASS** | `t5s4-compiler-regressions.js`: **12/12 PASS** on `triton5.html` (`__builtin_stdarg_start`, `__t5_cas32_bool`, `__floatdisf`, plus 9 NetBSD-exposed compiler bugs #1–#9). |
+| **§4 NetBSD `triton5` port & `libc.a`** | **PASS** | 35 MD headers, `csu`, `libc/arch/triton5`, unified NetBSD `softfloat` + `t5_softfp_bridge.c`, real `pthread.h`/`pthread_types.h`/`prop/plistref.h`, `libc.a` (23 MB, 1,036 members), `libutil.a` (268 KB), `libatf-c.a` (862 KB). |
+| **§5 Programs (23 requested)** | **22/23 PASS** | **22/22** built unmodified via `nbmake-triton5` (`basename`, `cat`, `cksum`, `cp`, `cut`, `dirname`, `echo`, `env`, `head`, `ls`, `mkdir`, `mv`, `printf`, `pwd`, `rm`, `rmdir`, `sort`, `tail`, `test`, `tr`, `uniq`, `wc`) and all **22/22 PASS** differential test against host. **`bin/expr` BLOCKED**: `netbsd-src-supplement-2.zip` (`byacc`) was not present in the uploaded files directory, and we did not install a third-party `yacc`. |
+| **Test 1 (Independent ELF check)** | **PASS** | Verified `libc.a`, `libtcc5rt.a`, and all 22 linked NetBSD ELF32 executables independently. |
+| **Test 2 (`nbmake` build log)** | **PASS** | Recorded in `work/obj-progs/nbmake-progs.log`. |
+| **Test 3 (ATF `tests/lib/libc`)** | **PARTIAL / FAIL** | Built `libatf-c.a` (17 objects via `nbmake-triton5`) and 10 unmodified NetBSD ATF libc test binaries (`t_strlen`, `t_strcmp`, `t_strchr`, `t_memchr`, `t_abs`, `t_div`, `t_atoi`, `t_strtol`, `t_fnmatch`, `t_sha2`). Running `t_abs -l` under `t5kern` fails inside ATF with `Precondition check failed at atf-c/tc.c:732: atf_tc_has_md_var(tc, name)` (uninvestigated due to turn budget; left honestly failing). |
+| **Test 4 (Differential programs)** | **PASS (22/22)** | **22/22 PASS** (`basename`, `cat`, `cksum`, `cp`, `cut`, `dirname`, `echo`, `env`, `head`, `ls`, `mkdir`, `mv`, `printf`, `pwd`, `rm`, `rmdir`, `sort`, `tail`, `test`, `tr`, `uniq`, `wc`) matching host stdout/stderr/exit/FS effects byte-for-byte. |
+| **Test 5 (FP `printf`/`strtod`)** | **PARTIAL / FAIL** | Ran 20 edge cases + 50 seeded doubles (`121,501,099` steps, `100.7 s`): `snprintf("%.17g")` `str_hash` matched host **bit-for-bit** (`93c5e3f316345675`), seeded random round-trip **50/50 PASS**, edge cases **19/20** (1 edge case bit-mismatch, likely `-0.0` sign bit). Full 100,000-double sweep exceeds the 10-minute command timeout in unoptimized JS emulation (~1.2M steps/double); harness supports `--count=100000`. |
+| **Test 6 (Stand-in kernel)** | **PASS** | **25/25** kernel syscall / `EFAULT` / `mmap` zeroing / `AT_PAGESZ=2187` / `sysconf` / `sysctl` / `setjmp` checks PASS + user read of supervisor memory faults with `SIGSEGV` (`signal=11`, `exit=139`). |
+| **Test 7 (DMA guard)** | **PASS** | Full boot + ELF load + run: `83` DMA writes (`3,729,060` bytes), **`0` writes outside kernel-named DMA buffer**. |
+| **Test 8 (7 Positive controls)** | **PASS (7/7)** | All 4 toolchain controls (`rename_ignored`, `tls_offset_off_by_word`, `reloc_wrong_sign`, `linker_align_round_down`) + all 3 kernel/runtime controls (`setjmp_missing_reg`, `kernel_read_off_by_one`, `auxv_pagesz_4096`) **CAUGHT**. |
+| **Test 9 (Stage 1–3 regressions)** | **PASS** | `triton5.html` byte-identical (`fc37638c...`); Stage 2 `t5-07-atomics` PASS (198 ms), `t5-10-balanced-oracle` (2,000,000 addresses) PASS (3,284 ms), `t5-11-balanced-null` PASS (114 ms). |
+| **Test 10 (`triton5-netbsd.html`)** | **PARTIAL / FAIL** | Built single-file offline `delivery-4/triton5-netbsd.html` (6.62 MB, embedding byte-identical Stage 2 `triton5.html` + SHA-256 check + `t5kern.elf` + all 22 NetBSD binaries). Headless `/usr/bin/chromium` over `file://` timed out waiting for `window.__t5NetbsdReady` (left honestly failing for next pass). |

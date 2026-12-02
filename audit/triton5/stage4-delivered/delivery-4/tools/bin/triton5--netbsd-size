@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+'use strict';
+const cli = require('../toolchain-cli');
+try {
+  process.exit(cli.runSIZE(process.argv.slice(2)));
+} catch (e) {
+  console.error('triton5--netbsd-size: ' + (e && e.message ? e.message : String(e)));
+  process.exit(1);
+}
