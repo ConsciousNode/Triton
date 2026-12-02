@@ -1,0 +1,9 @@
+t5c-01-conformance exit=0 3s :: t5c-01 Conformance: 32/32 clauses passed, JS===WASM=true
+t5c-03-softfp exit=1 16s :: Part A (1,000,000 random/op + edges, rt_softfp.c vs host IEEE 754): SOFTFP_1M_FAILS=0 (1149 ms)
+t5c-04-int64 exit=0 8s :: 
+t5c-05-both-cores exit=0 0s :: 
+t5c-06-selfhost exit=0 3s :: 
+t5c-07-gnu-ext exit=0 0s :: PASS t5c-07 GNU Extensions + NetBSD Builtins + Strict Attrs (21358 steps, JS===WASM 0x1a46b2ae)
+t5c-08-positive-controls exit=0 2s :: 
+t5c-02-diff-gcc exit=0 22s :: PASS t5c-02 Differential (2 workers, 22.0s): generated=2000, rejected_ubsan=0, run=2000, matched=2000/2000, JS===WASM=true
+DONE

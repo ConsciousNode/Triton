@@ -1,0 +1,8 @@
+64: * @param {boolean} [opts.recordDma]  Record all DMA ranges in bridge.dmaLog
+126:    dmaLog: bridge.dmaLog,
+echo "hello trit\n" exit 0 steps 80587963 dma 85 R 2 W 83 outside 0 [] 17794ms
+cat "b\na\nc\n" exit 0 steps 89151766 dma 93 R 3 W 90 outside 0 [] 19713ms
+ls "x\n" exit 0 steps 209893598 dma 162 R 5 W 157 outside 0 [] 45981ms
+sort "a\nb\nc\n" exit 0 steps 261163652 dma 111 R 4 W 107 outside 0 [] 164775ms
+
+[exited with code 0]
