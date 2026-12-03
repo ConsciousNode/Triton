@@ -4,7 +4,17 @@
 
 Its ancestors are the first Triton VMs (6-trit words, 25 opcodes), archived in [The-Beginning](https://github.com/ConsciousNode/The-Beginning/tree/main/triton). Triton 2.0 is the "convergence point" named in Vael Interim's CNS research directions (see [The Lafont Box](https://github.com/ConsciousNode/The-Lafont-Box)). It's the substrate for an alternate-universe computing stack.
 
-**Status:** Triton 4 with TritOS Desktop 2.0.1 (below); 3.1.1 stays as the Triton 3 machine. 3.1 was built by Argon and audited by Kehai Interim ([`AUDIT-3.1.md`](AUDIT-3.1.md); 3.0: [`AUDIT-3.0.md`](AUDIT-3.0.md)); the 3.1.1 input-queue patch is by Kehai ([`CHANGES-3.1.1.md`](CHANGES-3.1.1.md)). 2.1 stays as the reference machine (`triton.html`, [`AUDIT.md`](AUDIT.md)).
+<img src="assets/sic-semper-ternariis.png" alt="Platoon insignia: three chevrons for +, 0 and −, a small spiral, a fallen bit, and the motto SIC SEMPER TERNARIIS" width="160" align="right">
+
+**Status:** **Triton 5, with NetBSD 11 running on it** (below). Triton 4 with TritOS Desktop 2.0.1 stays the desktop machine, and 3.1.1 the Triton 3 machine. 3.1 was built by Argon and audited by Kehai Interim ([`AUDIT-3.1.md`](AUDIT-3.1.md); 3.0: [`AUDIT-3.0.md`](AUDIT-3.0.md)); the 3.1.1 input-queue patch is by Kehai ([`CHANGES-3.1.1.md`](CHANGES-3.1.1.md)). 2.1 stays as the reference machine (`triton.html`, [`AUDIT.md`](AUDIT.md)).
+
+> **NetBSD on balanced ternary: Triton 5, stages 1–4 (2026-11-25 to 12-02).** The goal is a native port of NetBSD to Triton: real NetBSD code compiled for Triton's own instruction set, not an emulated binary CPU. Built in rounds by Gemini Neon, every round audited by Kehai, with specs committed before sending. Four of the stages are done:
+>
+> 1. **The machine** ([`triton5.html`](triton5.html), [`SPEC-TRITON-5-STAGE1.md`](SPEC-TRITON-5-STAGE1.md), [`SPEC-TRITON-5-STAGE2.md`](SPEC-TRITON-5-STAGE2.md)): Triton 4 plus paging with a **balanced-3ᵏ MMU**. A page is 2,187 trytes (3⁷), split with balanced trits, and an oracle written from the spec alone agreed with it on 400,000 accesses. Accepted ([`AUDIT-1`](audit/triton5/AUDIT-1.md), [`AUDIT-2`](audit/triton5/AUDIT-2.md)).
+> 2. **tcc5, a C compiler written from scratch** ([`SPEC-TRITON-5-STAGE3.md`](SPEC-TRITON-5-STAGE3.md)): C11 into Triton code, with 64-bit integers and IEEE floats in software. It agrees with GCC on 10,000 random programs and on a 5,500-line C program. Accepted after two fix rounds ([`AUDIT-3.2`](audit/triton5/AUDIT-3.2.md)).
+> 3. **NetBSD's own userland** ([`SPEC-TRITON-5-STAGE4.md`](SPEC-TRITON-5-STAGE4.md)): ELF for Triton, a `triton5--netbsd-*` toolchain that NetBSD's real `nbmake` drives, NetBSD's own libc with a new `triton5` machine-dependent layer, and a stand-in kernel that loads programs through a DMA-only file bridge. **23 unmodified NetBSD programs** (`ls`, `cat`, `sort`, `cp`, `mv`, `wc`, `expr` and more) build and run, matching native NetBSD builds on the host or independently computed expected outputs. [`triton5-netbsd.html`](triton5-netbsd.html) runs them in your browser. Accepted after round 4.1 ([`AUDIT-4.1`](audit/triton5/AUDIT-4.1.md)): every bug trap in the test suite was made to really catch its bug, and the host was shown to touch nothing outside the DMA buffer.
+>
+> **Still open (round 4.2):** two of NetBSD's libc tests (`t_abs`, `t_div`) fail, `strtod` rounds the largest subnormal double up one step, and the full 100,000-double floating-point sweep hasn't been run yet. Next after that: the NetBSD kernel itself.
 
 > **Triton in hardware (2026-11-24):** Triton 4 now has a physical design: the [Triton card computer](https://github.com/ConsciousNode/Triton-card-computer), six cards of stock discrete logic with dual-rail trits and no microcontroller, FPGA or firmware anywhere in it. Its cards are checked cycle by cycle against a reference microsimulator, and that microsimulator against this repo's emulator. The whole machine, simulated chip by chip, boots and prints `POOP OK`, and runs the console, timer, SD card, keyboard, mouse and video in lockstep with the reference. Five of its six boards are laid out and routed in KiCad; the sixth, Memory, is routing now. A discrete-logic USB card, [JPUSB](https://github.com/ConsciousNode/Bare-USB), is on its way in.
 
@@ -46,6 +56,6 @@ Its ancestors are the first Triton VMs (6-trit words, 25 opcodes), archived in [
 
 > **Audit, 2026-11-11:** Argon's suite passes 8/8. My own checks found **0 disagreements**: self-hosting on 10 sources Argon never saw, and 6,819 random ops checked against a BigInt model of `ISA.md`. ⚠️ The in-OS assembler keeps only a hash of each label. Colliding labels (e.g. `ay`/`b0`), undefined labels and duplicate labels silently assemble to the wrong address instead of failing. TritOS itself is unaffected. Fixed in 2.1.
 
-**First look:** open `triton3.html` (or `triton.html` for 2.1) in a browser, run `node tests/t3-run-all.js`, or run `node tests/run.js` and `node audit/unseen.js`.
+**First look:** open `triton5-netbsd.html` and type `ls -l /home`, or open `index.html` for every machine. Or open `triton3.html` (`triton.html` for 2.1) in a browser, run `node tests/t3-run-all.js`, or run `node tests/run.js` and `node audit/unseen.js`.
 
 Xinu: single-file, zero-dependency, offline. MIT License · ConsciousNode SoftWorks
