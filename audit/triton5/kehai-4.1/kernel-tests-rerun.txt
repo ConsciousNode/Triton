@@ -1,0 +1,3 @@
+Test 6B supervisor access fault: signal=11 status=139 -> PASS
+Test 7 DMA guard: calls=83 dmaLog=85 outsideW=0 outsideR=0 dmaLogOutside=0 unmappedFrames=3830 guardModified=0/11490 -> PASS
+Test 8B: setjmp_missing_reg=CAUGHT (clean=0, mut=1), kernel_read_off_by_one=CAUGHT, auxv_pagesz_4096=CAUGHT

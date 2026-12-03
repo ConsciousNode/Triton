@@ -1,0 +1,6 @@
+expr 17 % 5 => "2\n" "" exit 0
+expr length ternary => "7\n" "" exit 0
+tr -d aeiou => "blncd trnry\n" "" exit 0
+ls -l /w => "total 1\n-rw-r--r--  1 0  0  8 Nov 14 22:13 trit.txt\n" "" exit 0
+test -d /w => "" "" exit 0
+EXIT 0

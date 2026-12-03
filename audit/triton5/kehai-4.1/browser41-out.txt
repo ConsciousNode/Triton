@@ -1,0 +1,8 @@
+ready 0.5
+ls -l /home -> {"exitStatus":0,"exitSignal":0,"stdout":"total 3\n-rw-r--r--  1 0  0   41 Nov 14 22:13 data.csv\n-rw-r--r--  1 0  0   46 Nov 14 22:13 fruits.txt\n-rw-r--r--  1 0  0  171 Nov 14 22:13 readme.txt\n","stderr":"","steps":213296132,"ms":26299,"badDma":0} 26.4 s
+cat /home/readme.txt -> {"exitStatus":0,"exitSignal":0,"stdout":"Welcome to NetBSD 11 userland running natively on balanced-ternary Triton 5!\nPage size: 2,187 trytes (balanced 3^7).\nToolchain: from-scratch tcc5 + ELF32 + NetBSD nbmake.\n","stderr":"","steps":89204417,"ms":11590,"badDma":0} 11.6 s
+sort /home/fruits.txt -> {"exitStatus":0,"exitSignal":0,"stdout":"apple\napple\nbanana\ncherry\ndate\nelderberry\nfig\n","stderr":"","steps":261223055,"ms":63414,"badDma":0} 63.5 s
+wc /home/fruits.txt -> {"exitStatus":0,"exitSignal":0,"stdout":"       7       7      46 /home/fruits.txt\n","stderr":"","steps":83138372,"ms":10309,"badDma":0} 10.4 s
+echo kehai was here -> {"exitStatus":0,"exitSignal":0,"stdout":"kehai was here\n","stderr":"","steps":80600533,"ms":9811,"badDma":0} 9.9 s
+errors: []
+EXIT 0
