@@ -1,0 +1,10 @@
+Batch start=0 count=50: exact=true steps=119476526 ms=39836
+  Host:    start=0 edges=20/20 rt=50/50 str_hash=93c5e3f316345675 bit_hash=891c70926a77a872
+  Triton5: start=0 edges=20/20 rt=50/50 str_hash=93c5e3f316345675 bit_hash=891c70926a77a872
+Batch start=50 count=50: exact=true steps=109569150 ms=35528
+  Host:    start=50 edges=0/0 rt=50/50 str_hash=a2e20dc18b380d6c bit_hash=bfdfa4b56b8799ae
+  Triton5: start=50 edges=0/0 rt=50/50 str_hash=a2e20dc18b380d6c bit_hash=bfdfa4b56b8799ae
+Combined SHA-256 Host:    320d545db80da1ab7c8a119685f82a08e15cbc3ed062291c8544aa8271f556d1
+Combined SHA-256 Triton5: 320d545db80da1ab7c8a119685f82a08e15cbc3ed062291c8544aa8271f556d1
+Total: 100 seeded doubles + 20 edges | 229045676 steps | wall=39935 ms (332.79 ms/double wall, 628.03 ms/double core) | status=PARTIAL
+EXIT 0

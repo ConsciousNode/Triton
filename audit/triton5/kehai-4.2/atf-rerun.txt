@@ -1,0 +1,14 @@
+
+=== t_abs: 4 test case(s) (abs_basic, imaxabs_basic, labs_basic, llabs_basic) ===
+  PASS t_abs:abs_basic exit=0 res="passed" steps=114696819
+  PASS t_abs:imaxabs_basic exit=0 res="passed" steps=114703323
+  PASS t_abs:labs_basic exit=0 res="passed" steps=114702242
+  PASS t_abs:llabs_basic exit=0 res="passed" steps=114706811
+
+=== t_div: 3 test case(s) (div_basic, ldiv_basic, lldiv_basic) ===
+  PASS t_div:div_basic exit=0 res="passed" steps=114529045
+  PASS t_div:ldiv_basic exit=0 res="passed" steps=114531940
+  PASS t_div:lldiv_basic exit=0 res="passed" steps=114536806
+
+NetBSD ATF libc tests: 7 PASS, 0 FAIL, 0 SKIP
+EXIT 0
