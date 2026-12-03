@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+'use strict';
+const cli = require('../toolchain-cli');
+try {
+  process.exit(cli.runSTRIP(process.argv.slice(2)));
+} catch (e) {
+  console.error('triton5--netbsd-strip: ' + (e && e.message ? e.message : String(e)));
+  process.exit(1);
+}

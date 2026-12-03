@@ -1,0 +1,37 @@
+#!/bin/sh
+ROOT="/working_dir/c_765fee4ae3a86cf5"
+NBMAKE="$ROOT/work/nbmake-build/nbmake"
+NETBSD="$ROOT/work/netbsd"
+SYSROOT="$ROOT/work/sysroot"
+TOOLBIN="$ROOT/delivery-4/tools/bin"
+export PATH="$TOOLBIN:$PATH"
+exec "$NBMAKE" -m "$NETBSD/share/mk" \
+  NETBSDSRCDIR="$NETBSD" \
+  BSDSRCDIR="$NETBSD" \
+  MACHINE=triton5 \
+  MACHINE_ARCH=triton5 \
+  MACHINE_CPU=triton5 \
+  DESTDIR="$SYSROOT" \
+  TOOLDIR="$ROOT/delivery-4/tools" \
+  TOOL_AWK=awk \
+  TOOL_SED=sed \
+  TOOL_YACC=yacc \
+  TOOL_LEX=lex \
+  CC="$TOOLBIN/triton5--netbsd-gcc" \
+  CPP="$TOOLBIN/triton5--netbsd-cpp" \
+  AS="$TOOLBIN/triton5--netbsd-as" \
+  LD="$TOOLBIN/triton5--netbsd-ld" \
+  AR="$TOOLBIN/triton5--netbsd-ar" \
+  RANLIB="$TOOLBIN/triton5--netbsd-ranlib" \
+  NM="$TOOLBIN/triton5--netbsd-nm" \
+  OBJCOPY="$TOOLBIN/triton5--netbsd-objcopy" \
+  STRIP="$TOOLBIN/triton5--netbsd-strip" \
+  SIZE="$TOOLBIN/triton5--netbsd-size" \
+  OBJDUMP="$TOOLBIN/triton5--netbsd-objdump" \
+  MKPIC=no MKPROFILE=no MKMAN=no MKLINT=no MKINFO=no MKNLS=no MKDOC=no \
+  MKDEBUG=no MKCTF=no NOCTF=yes MKPIE=no NOSTATICPIE=yes \
+  MKCRYPTO=no MKKERBEROS=no MKLDAP=no MKSKEY=no MKPAM=no MKYP=no MKZFS=no \
+  USE_JEMALLOC=no USE_SSP=no USE_FORT=no USE_RELRO=no \
+  NOGCCERROR=yes MKSHLIBDIR=no MKDYNAMICROOT=no \
+  USETOOLS=no \
+  "$@"
