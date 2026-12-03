@@ -1,8 +1,8 @@
-# Triton 5, stage 5a: NetBSD's own kernel boots on balanced ternary (DRAFT, not sent)
+# Triton 5, stage 5a: NetBSD's own kernel boots on balanced ternary
 
 ConsciousNode SoftWorks. Xinu rules: from-scratch, zero dependencies, no network, works offline. Our code is MIT;
 NetBSD's code stays under its own BSD licences. Inline everything, and label every inline (a comment naming where
-it came from). Spec by Kehai Interim, for Kham. **Draft: becomes "the copy sent" when Kham sends it.**
+it came from). Spec by Kehai Interim, for Kham; this is the copy sent.
 
 **Builder: Gemini Neon.** You built stages 1–4, all accepted (stage 4 after rounds 4.1 and 4.2). Read
 `audit/triton5/AUDIT-4.md`, `AUDIT-4.1.md` and `AUDIT-4.2.md` first.
@@ -25,13 +25,20 @@ Don't start them, and don't stub them. TritOS and its desktop are untouched.
 ## Attached
 - `triton-repo.zip`: the Triton repository at the commit named in `MANIFEST.md`, with stage 4 closed.
   - The machine stays **byte-identical**: `audit/triton5/delivery-2/triton5.html` (stage 2).
-  - The toolchain, libc and programs are stage 4's (`stage4.2-delivered/`).
-- `netbsd-src-subset.zip`: NetBSD source at the same netbsd-11 tag as stage 4, with what this round adds:
-  - `sys/` (kern, uvm, vfs, miscfs, ufs/ffs, dev/md, conf, lib/libkern and the rest `config` pulls in);
-  - `usr.bin/config` and `usr.sbin/makefs` (host tools, built natively with `tools/compat`);
-  - `sbin/init` and `bin/sh`;
-  - one existing port's `sys/arch/` tree as a model only.
+  - Stage 4's toolchain, libc, sysroot and programs: `audit/triton5/delivery-4-zips/triton5-stage4-round4.2.zip`.
+    Its sysroot lacks 11 `machine/` headers that `triton5-stage4-round4.1.zip` has; the 4.2 audit
+    (`audit/triton5/AUDIT-4.2.md`) backfilled them from 4.1. Do the same, and say so.
+- `netbsd-src-subset-5a.zip`: NetBSD source from the netbsd-11 branch (11.1_STABLE, commit named in `MANIFEST.md`),
+  self-contained:
+  - all of `sys/` except `sys/external`'s sources: only its `files.*` and `conf/` files are kept, because
+    `sys/conf/files` includes them. A minimal kernel shouldn't select those drivers. If yours needs one, say which;
+  - `sys/arch/riscv` as the model port only (no other `sys/arch`);
+  - `usr.bin/config`, `tools/config`, `usr.sbin/makefs`, `tools/makefs`, `sbin/init`, `bin/sh`;
+  - again, for a self-contained tree: `lib/libc`, `lib/csu`, `lib/libutil`, `common`, `include`, `share/mk`,
+    `tools/make`, `usr.bin/make`, `tools/compat`.
 
+  Stage 4 was built against 11.1_STABLE too. If this commit differs from stage 4's in a way that matters (headers
+  libc was built with, `syscalls.master`), say what and how you handled it.
   **Never change NetBSD's machine-independent code to get around a bug in our tools; fix the tools.** The only
   machine-independent changes allowed are in §3.
 
