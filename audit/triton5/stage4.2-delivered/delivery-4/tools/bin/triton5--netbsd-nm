@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+'use strict';
+const cli = require('../toolchain-cli');
+try {
+  process.exit(cli.runNM(process.argv.slice(2)));
+} catch (e) {
+  console.error('triton5--netbsd-nm: ' + (e && e.message ? e.message : String(e)));
+  process.exit(1);
+}

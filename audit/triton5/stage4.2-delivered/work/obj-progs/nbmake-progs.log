@@ -1,0 +1,383 @@
+=== Building bin/echo ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/echo && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   echo  echo.o  echo.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/echo && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   echo  echo.o  echo.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  echo/echo.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wconversion -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/echo/echo.c -o echo.o
+#      link  echo/echo
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o echo  echo.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/cat ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/cat && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cat  cat.o  cat.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/cat && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cat  cat.o  cat.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  cat/cat.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/cat/cat.c -o cat.o
+#      link  cat/cat
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o cat  cat.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/ls ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/ls && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   ls  cmp.o ls.o main.o print.o util.o  cmp.ln ls.ln main.ln print.ln util.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/ls && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   ls  cmp.o ls.o main.o print.o util.o  cmp.ln ls.ln main.ln print.ln util.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  ls/cmp.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/ls/cmp.c -o cmp.o
+#   compile  ls/ls.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/ls/ls.c -o ls.o
+#   compile  ls/main.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/ls/main.c -o main.o
+#   compile  ls/print.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/ls/print.c -o print.o
+#   compile  ls/util.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/ls/util.c -o util.o
+#      link  ls/ls
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o ls  cmp.o ls.o main.o print.o util.o  -lutil     
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/pwd ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/pwd && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   pwd  pwd.o  pwd.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/pwd && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   pwd  pwd.o  pwd.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  pwd/pwd.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/pwd/pwd.c -o pwd.o
+#      link  pwd/pwd
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o pwd  pwd.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/mkdir ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/mkdir && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   mkdir  mkdir.o  mkdir.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/mkdir && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   mkdir  mkdir.o  mkdir.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  mkdir/mkdir.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/mkdir/mkdir.c -o mkdir.o
+#      link  mkdir/mkdir
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o mkdir  mkdir.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/rmdir ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/rmdir && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   rmdir  rmdir.o  rmdir.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/rmdir && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   rmdir  rmdir.o  rmdir.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  rmdir/rmdir.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/rmdir/rmdir.c -o rmdir.o
+#      link  rmdir/rmdir
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o rmdir  rmdir.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/rm ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/rm && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   rm  rm.o  rm.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/rm && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   rm  rm.o  rm.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  rm/rm.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/rm/rm.c -o rm.o
+#      link  rm/rm
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o rm  rm.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/cp ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/cp && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cp  cp.o utils.o  cp.ln utils.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/cp && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cp  cp.o utils.o  cp.ln utils.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  cp/cp.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/cp/cp.c -o cp.o
+#   compile  cp/utils.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/cp/utils.c -o utils.o
+#      link  cp/cp
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o cp  cp.o utils.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/mv ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/mv && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   mv  mv.o  mv.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/mv && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   mv  mv.o  mv.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  mv/mv.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/mv/mv.c -o mv.o
+#      link  mv/mv
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o mv  mv.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building bin/test ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/test && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   test  test.o  test.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/test && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   test  test.o  test.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  test/test.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/test/test.c -o test.o
+#      link  test/test
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o test  test.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/wc ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/wc && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   wc  wc.o  wc.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/wc && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   wc  wc.o  wc.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  wc/wc.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/wc/wc.c -o wc.o
+#      link  wc/wc
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o wc  wc.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/head ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/head && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   head  head.o  head.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/head && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   head  head.o  head.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  head/head.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/head/head.c -o head.o
+#      link  head/head
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o head  head.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/tail ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/tail && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   tail  forward.o misc.o read.o reverse.o tail.o  forward.ln misc.ln read.ln reverse.ln tail.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tail && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   tail  forward.o misc.o read.o reverse.o tail.o  forward.ln misc.ln read.ln reverse.ln tail.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  tail/forward.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tail/forward.c -o forward.o
+#   compile  tail/misc.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tail/misc.c -o misc.o
+#   compile  tail/read.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tail/read.c -o read.o
+#   compile  tail/reverse.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tail/reverse.c -o reverse.o
+#   compile  tail/tail.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tail/tail.c -o tail.o
+#      link  tail/tail
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o tail  forward.o misc.o read.o reverse.o tail.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/sort ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/sort && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   sort  append.o fields.o files.o fsort.o init.o msort.o sort.o tmp.o radix_sort.o  append.ln fields.ln files.ln fsort.ln init.ln msort.ln sort.ln tmp.ln radix_sort.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   sort  append.o fields.o files.o fsort.o init.o msort.o sort.o tmp.o radix_sort.o  append.ln fields.ln files.ln fsort.ln init.ln msort.ln sort.ln tmp.ln radix_sort.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  sort/append.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/append.c -o append.o
+#   compile  sort/fields.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/fields.c -o fields.o
+#   compile  sort/files.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/files.c -o files.o
+#   compile  sort/fsort.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/fsort.c -o fsort.o
+#   compile  sort/init.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c  -Wno-format-truncation    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/init.c -o init.o
+#   compile  sort/msort.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/msort.c -o msort.o
+#   compile  sort/sort.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/sort.c -o sort.o
+#   compile  sort/tmp.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/tmp.c -o tmp.o
+#   compile  sort/radix_sort.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/sort/radix_sort.c -o radix_sort.o
+#      link  sort/sort
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o sort  append.o fields.o files.o fsort.o init.o msort.o sort.o tmp.o radix_sort.o  -lutil     
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/tr ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/tr && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   tr  str.o tr.o  str.ln tr.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tr && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   tr  str.o tr.o  str.ln tr.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  tr/str.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tr/str.c -o str.o
+#   compile  tr/tr.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/tr/tr.c -o tr.o
+#      link  tr/tr
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o tr  str.o tr.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/cut ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/cut && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cut  cut.o  cut.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cut && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cut  cut.o  cut.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  cut/cut.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cut/cut.c -o cut.o
+#      link  cut/cut
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o cut  cut.o  -lutil     
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/uniq ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/uniq && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   uniq  uniq.o  uniq.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/uniq && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   uniq  uniq.o  uniq.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  uniq/uniq.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/uniq/uniq.c -o uniq.o
+#      link  uniq/uniq
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o uniq  uniq.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/printf ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/printf && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   printf  printf.o  printf.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/printf && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   printf  printf.o  printf.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  printf/printf.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wconversion -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c -Wno-format-nonliteral   /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/printf/printf.c -o printf.o
+#      link  printf/printf
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o printf  printf.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/cksum ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/cksum && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cksum  cksum.o crc.o md2.o md4.o md5.o sha1.o rmd160.o print.o sum1.o sum2.o sha256.o sha384.o sha512.o  cksum.ln crc.ln md2.ln md4.ln md5.ln sha1.ln rmd160.ln print.ln sum1.ln sum2.ln sha256.ln sha384.ln sha512.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   cksum  cksum.o crc.o md2.o md4.o md5.o sha1.o rmd160.o print.o sum1.o sum2.o sha256.o sha384.o sha512.o  cksum.ln crc.ln md2.ln md4.ln md5.ln sha1.ln rmd160.ln print.ln sum1.ln sum2.ln sha256.ln sha384.ln sha512.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  cksum/cksum.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/cksum.c -o cksum.o
+#   compile  cksum/crc.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/crc.c -o crc.o
+#   compile  cksum/md2.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/md2.c -o md2.o
+#   compile  cksum/md4.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/md4.c -o md4.o
+#   compile  cksum/md5.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/md5.c -o md5.o
+#   compile  cksum/sha1.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/sha1.c -o sha1.o
+#   compile  cksum/rmd160.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/rmd160.c -o rmd160.o
+#   compile  cksum/print.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/print.c -o print.o
+#   compile  cksum/sum1.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/sum1.c -o sum1.o
+#   compile  cksum/sum2.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/sum2.c -o sum2.o
+#   compile  cksum/sha256.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/sha256.c -o sha256.o
+#   compile  cksum/sha384.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/sha384.c -o sha384.o
+#   compile  cksum/sha512.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/cksum/sha512.c -o sha512.o
+#      link  cksum/cksum
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o cksum  cksum.o crc.o md2.o md4.o md5.o sha1.o rmd160.o print.o sum1.o sum2.o sha256.o sha384.o sha512.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/basename ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/basename && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   basename  basename.o  basename.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/basename && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   basename  basename.o  basename.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  basename/basename.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/basename/basename.c -o basename.o
+#      link  basename/basename
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o basename  basename.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/dirname ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/dirname && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   dirname  dirname.o  dirname.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/dirname && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   dirname  dirname.o  dirname.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  dirname/dirname.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/dirname/dirname.c -o dirname.o
+#      link  dirname/dirname
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o dirname  dirname.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+=== Building usr.bin/env ===
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/env && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   env  env.o  env.ln || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/env && rm -f a.out [Ee]rrs mklog core *.core .gdbinit   env  env.o  env.ln || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#   compile  env/env.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length        -c    /working_dir/c_765fee4ae3a86cf5/work/netbsd/usr.bin/env/env.c -o env.o
+#      link  env/env
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel     -o env  env.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+(cd /working_dir/c_765fee4ae3a86cf5/work/obj-progs/expr && rm -f a.out [Ee]rrs mklog core *.core .gdbinit expr.c  expr  expr.o   || true) 
+(cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/expr && rm -f a.out [Ee]rrs mklog core *.core .gdbinit expr.c  expr  expr.o   || true) 
+/usr/bin/sh: 1: cd: can't cd to /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib
+nbmake: /working_dir/c_765fee4ae3a86cf5/work/netbsd/share/mk/bsd.prog.mk:225: warning: Command "cd /working_dir/c_765fee4ae3a86cf5/work/netbsd/crypto/external/bsd/openssh/lib &&  /working_dir/c_765fee4ae3a86cf5/work/nbmake-build/nbmake -B -r -V .OBJDIR -f /dev/null xxx" exited with status 2
+rm -f .gdbinit
+echo "set solib-absolute-prefix /working_dir/c_765fee4ae3a86cf5/work/sysroot" > .gdbinit
+#      yacc  expr/expr.c
+/working_dir/c_765fee4ae3a86cf5/work/host-tools/bin/nbyacc       -o expr.c /working_dir/c_765fee4ae3a86cf5/work/netbsd/bin/expr/expr.y
+#   compile  expr/expr.o
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc -O2    -msoft-float    -std=gnu11    -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wno-sign-compare  -Wsystem-headers   -Wno-traditional  -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wno-unused-parameter -Wno-sign-compare -Wold-style-definition -Wsign-compare -Wformat=2  -Wno-format-zero-length     -fwrapv    -c    expr.c -o expr.o
+#      link  expr/expr
+/working_dir/c_765fee4ae3a86cf5/delivery-4/tools/bin/triton5--netbsd-gcc     -Wl,--warn-shared-textrel   -static  -o expr  expr.o      
+triton5--netbsd-ld: warning: __findenv: warning: __findenv is an internal obsolete function.
