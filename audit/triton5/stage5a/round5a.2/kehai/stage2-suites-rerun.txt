@@ -1,0 +1,130 @@
+====================================================================
+TRITON 5.0 FULL VERIFICATION SUITE (Stage 1 + Stage 2: 15 suites)
+====================================================================
+
+/tmp/s2/tests/t3-common.js:20
+    throw new Error(`Could not find ${filename} relative to ${repoRoot}`);
+    ^
+
+Error: Could not find triton4.html relative to /tmp/s2
+    at loadHtmlModule (/tmp/s2/tests/t3-common.js:20:11)
+    at Object.<anonymous> (/tmp/s2/tests/t5-01-compat.js:24:19)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[PASS] t5-02-lockstep: JS === WASM state hash verified after EVERY step for 2,100,000 steps (+ 4,200 full-memory computeStateHash checks) across 729/2187/4096 with paging ON & all 20 new opcodes in 9804 ms
+[PASS] t5-03-paging-oracle: 300,000 seeded accesses (100,000/pageSize x 3) matched independent oracle on JS & WASM in 1115 ms
+[PASS] t5-04-binary-oracle: 15 ops, 9,625 edges + 18 64-bit pair tests + 15,000,000 random cases (1,000,000/op) matched BigInt oracle in 12905 ms
+[PASS] t5-05-restartability: 7 instruction classes (FETCH, LT_ST, LW_SW_STRADDLE, PUSH_POP_CALL_RET, CAS_STRADDLE, BCOPY_MIDWAY, BFILL_MIDWAY) demand-faulted, mapped, and resumed identically to no-fault ref across 729/2187/4096 on JS & WASM in 235 ms
+[PASS] t5-06-positive-controls: All 4/4 mutants caught (mmu_skip_user_bit, mmu_never_set_dirty_bit, wrapu_off_by_one, bcopy_restarts_from_beginning) in 383 ms
+[PASS] t5-07-atomics: CAS under interleaved IRQ_TIMER (unpaged=599, paged=599, 0 lost updates), WFI wake (50 steps), RDTLS/SCRATCH verified JS === WASM in 224 ms
+[PASS] t5-08-pagesize-bench: Measured 4 workloads x 3 page sizes (729/2187/4096) in 257 ms
+  sequential_sweep  ps= 729 | walkSteps=   495 | tlbHit= 99.59% | splitDivSteps= 640000 | tableTrytes=1458
+  sequential_sweep  ps=2187 | walkSteps=   165 | tlbHit= 99.86% | splitDivSteps= 760000 | tableTrytes=4374
+  sequential_sweep  ps=4096 | walkSteps=    90 | tlbHit= 99.92% | splitDivSteps= 880000 | tableTrytes=6144
+  random_access     ps= 729 | walkSteps= 35729 | tlbHit= 12.83% | splitDivSteps= 320000 | tableTrytes=2916
+  random_access     ps=2187 | walkSteps= 24655 | tlbHit= 39.07% | splitDivSteps= 380000 | tableTrytes=4374
+  random_access     ps=4096 | walkSteps= 10898 | tlbHit= 73.13% | splitDivSteps= 440000 | tableTrytes=6144
+  fork_cow          ps= 729 | walkSteps= 10602 | tlbHit= 36.86% | splitDivSteps= 130432 | tableTrytes=1458
+  fork_cow          ps=2187 | walkSteps=   474 | tlbHit= 97.72% | splitDivSteps= 153045 | tableTrytes=4374
+  fork_cow          ps=4096 | walkSteps=   178 | tlbHit= 99.25% | splitDivSteps= 176660 | tableTrytes=6144
+  tlb_thrash        ps= 729 | walkSteps= 25728 | tlbHit=  0.00% | splitDivSteps= 204800 | tableTrytes=1458
+  tlb_thrash        ps=2187 | walkSteps= 25728 | tlbHit=  0.00% | splitDivSteps= 243200 | tableTrytes=4374
+  tlb_thrash        ps=4096 | walkSteps= 25728 | tlbHit=  0.00% | splitDivSteps= 281600 | tableTrytes=6144
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/s2/desktop/tritos-desktop-2.html'
+    at Object.readFileSync (node:fs:440:20)
+    at runBrowserTest (/tmp/s2/tests/t5-09-browser.js:31:21)
+    at Object.<anonymous> (/tmp/s2/tests/t5-09-browser.js:158:15)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/s2/desktop/tritos-desktop-2.html'
+}
+
+Node.js v22.23.5
+[PASS] t5-10-balanced-oracle: 2,000,000 addresses (1,000,000/size x 2, all ±B/±(B+1) boundaries) + centred negative-index walks verified JS === WASM in 2638 ms
+[PASS] t5-11-balanced-null: NULL (-B) read/write/exec faults (EADDR=-B), vpage0 guard, frame0 guard, and machine-space CALLX verified JS === WASM across 729 & 2187 in 110 ms
+[PASS] t5-12-balanced-restart: BCOPY, BFILL, and LW/SW straddling (+B -> -B) page boundary restarted identically to no-fault ref (JS === WASM every step) across 729 & 2187 in 412 ms
+[PASS] t5-13-balanced-pos-controls: All 7/7 balanced-3^k mutants caught (unsigned_for_balanced, unsigned_one_level_only, bias_off_by_one, table_base_entry_zero, frame_zero_used, eaddr_in_c_space, vpage_zero_mapped) in 487 ms
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/s2/desktop/guest-200.asm'
+    at Object.readFileSync (node:fs:440:20)
+    at collectDesktopTrace (/tmp/s2/tests/t5-14-all-designs-bench.js:72:21)
+    at runAllDesignsBench (/tmp/s2/tests/t5-14-all-designs-bench.js:220:24)
+    at Object.<anonymous> (/tmp/s2/tests/t5-14-all-designs-bench.js:247:15)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/s2/desktop/guest-200.asm'
+}
+
+Node.js v22.23.5
+/tmp/s2/tests/t5-15-balanced-browser.js:118
+    throw new Error(`[t5-15] Headless Chromium run failed:\n${r.stderr}`);
+    ^
+
+Error: [t5-15] Headless Chromium run failed:
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    from selenium import webdriver
+ModuleNotFoundError: No module named 'selenium'
+
+    at runBalancedBrowserTest (/tmp/s2/tests/t5-15-balanced-browser.js:118:11)
+    at Object.<anonymous> (/tmp/s2/tests/t5-15-balanced-browser.js:144:15)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+
+====================================================================
+TRITON 5.0 SUITE SUMMARY: 11 passed, 4 failed (total 15) in 29550 ms
+====================================================================
+/tmp/s2/tests/t3-common.js:20
+    throw new Error(`Could not find ${filename} relative to ${repoRoot}`);
+    ^
+
+Error: Could not find triton4.html relative to /tmp/s2
+    at loadHtmlModule (/tmp/s2/tests/t3-common.js:20:11)
+    at Object.<anonymous> (/tmp/s2/tests/t5-generate-docs.js:22:42)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.23.5
+[PASS] t5-generate-report: Generated REPORT-5.md (11,923 bytes) from 15 JSONL records
+EXIT 1

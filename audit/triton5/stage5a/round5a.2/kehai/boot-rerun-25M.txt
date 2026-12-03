@@ -1,0 +1,17 @@
+
+--- BOOT RESULT ---
+{
+  "stopReason": "max_steps",
+  "steps": 25000000,
+  "elapsedMs": 5575,
+  "halted": 0,
+  "pc": 74751397,
+  "sp": 80841160,
+  "priv": 0,
+  "pgEn": 1,
+  "ecause": 13,
+  "epc": 73025083,
+  "badvaddr": -1078,
+  "outputLen": 0
+}
+EXIT 0
