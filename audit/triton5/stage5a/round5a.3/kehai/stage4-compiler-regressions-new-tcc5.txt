@@ -1,0 +1,17 @@
+  PASS step3_builtin_stdarg_start
+  PASS step3_t5_cas32_bool
+  PASS step3_floatdisf_conv
+  PASS reg1_multiline_macro
+  PASS reg2_c11_pragma_op
+  PASS reg3_asm_adjacent_strings
+  PASS reg4_forward_struct_completion
+  PASS reg5_self_ref_initializers
+  PASS reg6_addr_const_and_long_branch
+  PASS reg7_multiline_comment_in_if
+  PASS reg8_const_struct_strlit
+  PASS reg9_braced_str_char_array
+  PASS reg10_sret_arg_call
+  PASS reg11_float_const_expr
+
+Compiler regressions & Step-3 runtime tests: 14/14 PASS
+EXIT 0

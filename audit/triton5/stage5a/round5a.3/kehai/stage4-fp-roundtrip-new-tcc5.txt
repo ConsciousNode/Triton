@@ -1,0 +1,4 @@
+Host:    start=0 edges=20/20 rt=2000/2000 str_hash=2806c257ad435bc0 bit_hash=35137591a55e3728
+Triton5: start=0 edges=20/20 rt=2000/2000 str_hash=2806c257ad435bc0 bit_hash=35137591a55e3728 (1647207832 steps, 556790 ms, 275.64 ms/double on WASM)
+Test 5 FP round-trip (2000 seeded doubles + 20 edges): PARTIAL
+EXIT 0
