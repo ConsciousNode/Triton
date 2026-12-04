@@ -1,0 +1,5 @@
+   text	   data	    bss	    dec	    hex	filename
+6990280	  68116	  86708	7145104	 6d0690	netbsd
+
+1417670a4c3b2b71dc0d90cb37bb516405fecb5ee625ab045e7ecce500a0545d  /working_dir/c_12ff370168d7adc0/work/kern-build/netbsd
+EXIT 0 secs 185

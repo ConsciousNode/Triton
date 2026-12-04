@@ -1,0 +1,10 @@
+Rebuild at /home/claude/t5a4rb1 (different path), MKREPRO=yes:
+8cabeebaac4ab05b31ac3f36fb7ef0991deee2c1c80c1e6d14bd421ad0ed80e9  /home/claude/t5a4rb1/obj/netbsd
+Delivered:
+1417670a4c3b2b71dc0d90cb37bb516405fecb5ee625ab045e7ecce500a0545d  /home/claude/t5a4/delivery-5a/kernel/netbsd
+Differing bytes: 51969 (same size 14176740)
+Cause: __FILE__ strings embed the source path; tcc5 ignores -fmacro-prefix-map:
+/home/claude/t5a4rb1/src/sys/crypto/blake2/blake2s.c
+/home/claude/t5a4rb1/src/sys/crypto/blake2/blake2s.c
+/working_dir/c_12ff370168d7adc0/work/netbsd/sys/crypto/blake2/blake2s.c
+/working_dir/c_12ff370168d7adc0/work/netbsd/sys/crypto/blake2/blake2s.c

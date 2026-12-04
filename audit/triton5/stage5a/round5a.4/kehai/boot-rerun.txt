@@ -1,0 +1,40 @@
+[   1.0000000] Copyright (c) 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003,
+[   1.0000000]     2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013,
+[   1.0000000]     2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023,
+[   1.0000000]     2024, 2025, 2026
+[   1.0000000]     The NetBSD Foundation, Inc.  All rights reserved.
+[   1.0000000] Copyright (c) 1982, 1986, 1989, 1991, 1993
+[   1.0000000]     The Regents of the University of California.  All rights reserved.
+
+[   1.0000000] NetBSD 11.1_STABLE (kern-build)
+[   1.0000000] total memory = 28804 KB
+[   1.0000000] avail memory = 8149 KB
+[   1.0000000] cpu0: Triton 5.0 Balanced-Ternary (3^7 pages), page size 2187 trytes (3^7 balanced)
+[   1.0000000] total memory = 29496069 (13487 pages)
+[   1.0000000] mainbus0 (root)
+[   1.0000000] cpu0 at mainbus0: Triton 5.0 Balanced-Ternary (27-trit, 3^7 MMU)
+[   1.0000000] tritoncons0 at mainbus0: Triton 5 console (ports 0/1, IRQ_KBD)
+[   1.0000000] tritonclock0 at mainbus0: Triton 5 periodic timer (port 9, IRQ_TIMER, RTC port 32)
+[   1.0000000] WARNING: system needs entropy for security; see entropy(7)
+[ 1813.6397460] root on md0a dumps on md0b
+[ 1860.9027360] kern.module.path=/stand/triton5/11.1/modules
+[ 1863.8897460] WARNING: no TOD clock present
+[ 1865.3994710] WARNING: using filesystem time
+[ 1867.0614110] WARNING: CHECK AND RESET THE DATE!
+
+--- BOOT RESULT ---
+{
+  "stopReason": "max_steps",
+  "steps": 600000000,
+  "elapsedMs": 179011,
+  "halted": 0,
+  "pc": 75460269,
+  "sp": 141171791,
+  "priv": 0,
+  "pgEn": 1,
+  "ecause": 7,
+  "epc": 71663525,
+  "badvaddr": 0,
+  "outputLen": 1393
+}
+EXIT 0

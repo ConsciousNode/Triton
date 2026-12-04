@@ -1,0 +1,2 @@
+ESR = SF + 3*CF + 9*OF + 27*PRIV + 81*IE  (triton5.html:2301), PRIV 0=supervisor 1=user
+108 states. old check ((ESR/27)%3 != 0) wrong in 39; new check (((ESR+121)/27)%3 != 1) wrong in 0
