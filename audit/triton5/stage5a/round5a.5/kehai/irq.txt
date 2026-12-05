@@ -1,0 +1,3 @@
+Normal build: {"out":"ALLREGS:PASS irqs=38\nMEMMOVE:PASS irqs=842","steps":9448781,"halted":1,"ecause":7}
+Positive control (TRITON5_BUG_IRQ_SKIP_R3): {"out":"FAIL:ALLREGS:REG=R3 irqs=19","steps":271769,"halted":1,"ecause":7}
+IRQ-memmove test: normal=PASS, positive_control_caught_R3=PASS

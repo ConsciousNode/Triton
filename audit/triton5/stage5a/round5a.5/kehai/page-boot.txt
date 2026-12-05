@@ -1,0 +1,20 @@
+errors ["Cannot read properties of null (reading 'getContext')"]
+
+[   1.0000000] WARNING: system needs entropy for security; see entropy(7)
+[   3.8479239] root on md0a dumps on md0b
+[   3.8877420] kern.module.path=/stand/triton5/11.1/modules
+[   3.8977754] WARNING: no TOD clock present
+[   3.8977754] WARNING: using filesystem time
+[   3.9102585] WARNING: CHECK AND RESET THE DATE!
+[   4.0277409] exec[pid=1]: loading .text (1836552 trytes at 0x88b)
+[   7.8576088] exec[pid=1]: .text 524288/1836552
+[  10.3975703] exec[pid=1]: .text 1048576/1836552
+[  12.4075703] exec[pid=1]: .text 1572864/1836552
+[  13.0275703] exec[pid=1]: .text 1836552/1836552
+[  13.0776172] exec[pid=1]: loaded .text (1836552 trytes)
+[  13.2075703] init: exec entry=0x88b sp=0x88ab54 psstr=0x88aff0
+[  13.6985361] exec[pid=48]: loading .text (3833604 trytes at 0x88b)
+[  17.6378081] exec[pid=48]: .text 524288/3833604
+[  20.1675703] exec[pid=48]: .text 1048576/3833604
+
+Send

@@ -1,0 +1,4 @@
+
+Built kernel: /home/claude/t5a5rb/TRITON5/netbsd
+a46be477b01073cf1bbbc18d4519fd4ff7e887ddf45b78262339b5c1d10c649c  /home/claude/t5a5rb/TRITON5/netbsd
+a46be477b01073cf1bbbc18d4519fd4ff7e887ddf45b78262339b5c1d10c649c  /home/claude/t5a5rb/TRITON5/netbsd
